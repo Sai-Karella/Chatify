@@ -1,4 +1,4 @@
-# ChatLink
+# Chatify
 
 A modern real-time chat application built with React, Vite, Express, MongoDB, and Socket.IO.
 
